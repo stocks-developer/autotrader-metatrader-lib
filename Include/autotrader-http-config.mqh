@@ -53,10 +53,8 @@ string AT_BASE_URL = "https://apix.stocksdeveloper.in";
 * of it. Each chart running the library keeps its own copy, so two Expert
 * Advisors on one account make twice the requests.
 *
-* Lowering these does NOT get you fresher data. The server refreshes each
-* dataset from your broker about once a second at most and answers anything
-* faster from its own copy, so a smaller number here buys extra requests and
-* the same numbers. Raise them if you trade slowly and want less traffic.
+* Lowering these does NOT get you fresher data. It only uses more of your
+* API limit. Raise them if you trade slowly and want less traffic.
 *
 * Positions are refreshed less often than orders. A strategy usually needs to
 * see an order fill quickly, and for a live price the chart's own price feed
