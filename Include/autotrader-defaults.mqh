@@ -4,7 +4,7 @@
 /************************************************
 * Contains default value functions.
 *
-* Author: Pritesh Mhatre
+* Author: Stocks Developer
 ************************************************/
 
 

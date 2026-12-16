@@ -4,7 +4,7 @@
 /************************************************
 * Utility functions data conversion.
 *
-* Author: Pritesh Mhatre
+* Author: Stocks Developer
 ************************************************/
 
 template<typename T>
